@@ -200,7 +200,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -215,6 +215,50 @@
     "@value": "A link from a study's own node to the canonical node that several studies share, with the basis of the join."
    },
    "skos:notation": "CrossStudyLink"
+  },
+  {
+   "@id": "esra:DFTEnergyCutoff",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Dftenergy cutoff"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The plane-wave kinetic-energy cutoff of a DFT calculation's basis set (eV)."
+   },
+   "skos:notation": "DFTEnergyCutoff"
+  },
+  {
+   "@id": "esra:DFTKPointMesh",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Dftkpoint mesh"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The k-point mesh a DFT calculation samples the Brillouin zone with, as given, for example 4x4x4."
+   },
+   "skos:notation": "DFTKPointMesh"
   },
   {
    "@id": "esra:DataCard",
@@ -237,6 +281,28 @@
     "@value": "The index of a study graph. Read first."
    },
    "skos:notation": "DataCard"
+  },
+  {
+   "@id": "esra:DataQualityAssessment",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Data quality assessment"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The uploader's declaration that a dataset's data has caveats or a problem, with what went wrong, the issue keys, a note and, when given, what it affects."
+   },
+   "skos:notation": "DataQualityAssessment"
   },
   {
    "@id": "esra:DerivedValue",
@@ -430,6 +496,72 @@
    }
   },
   {
+   "@id": "esra:MDSimulationTime",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Mdsimulation time"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The total simulated time of a molecular dynamics run (ns)."
+   },
+   "skos:notation": "MDSimulationTime"
+  },
+  {
+   "@id": "esra:MLIPEnergyMAE",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Mlipenergy mae"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The mean absolute error of a machine-learned interatomic potential's energies on its validation set (meV/atom)."
+   },
+   "skos:notation": "MLIPEnergyMAE"
+  },
+  {
+   "@id": "esra:MLIPForceMAE",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Mlipforce mae"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The mean absolute error of a machine-learned interatomic potential's forces on its validation set (meV/Å)."
+   },
+   "skos:notation": "MLIPForceMAE"
+  },
+  {
    "@id": "esra:Material",
    "@type": "owl:Class",
    "dcterms:creator": "ESRA platform",
@@ -566,6 +698,28 @@
    }
   },
   {
+   "@id": "esra:QMax",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Qmax"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The largest scattering-vector magnitude q of the range a scattering measurement or its analysis uses (Å⁻¹); for a pair distribution function, the cut-off of the Fourier transform, which sets the real-space resolution."
+   },
+   "skos:notation": "QMax"
+  },
+  {
    "@id": "esra:Question",
    "@type": "owl:Class",
    "dcterms:creator": "ESRA platform",
@@ -596,7 +750,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -641,7 +795,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -701,6 +855,72 @@
     "@language": "en",
     "@value": "One deposited study folder and everything the scan found in it."
    }
+  },
+  {
+   "@id": "esra:SynthesisCard",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Synthesis card"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A synthesis card: one batch made with one recipe, with its scope, input materials, shared steps and the products it made, one row each."
+   },
+   "skos:notation": "SynthesisCard"
+  },
+  {
+   "@id": "esra:SynthesisSample",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Synthesis sample"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A product of a synthesis card that a dataset is linked to, named by its ESRA sample ID."
+   },
+   "skos:notation": "SynthesisSample"
+  },
+  {
+   "@id": "esra:TEMCameraLength",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Temcamera length"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The effective camera length of a TEM diffraction pattern (m)."
+   },
+   "skos:notation": "TEMCameraLength"
   },
   {
    "@id": "esra:Table",
@@ -793,7 +1013,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -810,12 +1030,34 @@
    "skos:notation": "ValueBlock"
   },
   {
+   "@id": "esra:XRDStepSize",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Xrdstep size"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The 2θ step between successive points of an X-ray diffraction scan (°)."
+   },
+   "skos:notation": "XRDStepSize"
+  },
+  {
    "@id": "esra:about",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -842,7 +1084,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -968,6 +1210,30 @@
    "skos:notation": "actsOn"
   },
   {
+   "@id": "esra:affects",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "affects"
+   },
+   "schema:domainIncludes": {
+    "@id": "esra:DataQualityAssessment"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "Which files or part of the dataset the declared data-quality problem affects, as the uploader wrote it."
+   }
+  },
+  {
    "@id": "esra:alerts",
    "@type": "owl:ObjectProperty",
    "dcterms:creator": "ESRA platform",
@@ -1069,7 +1335,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -1087,6 +1353,100 @@
     "@value": "Another locator where the same value is also stated."
    },
    "skos:notation": "altLocator"
+  },
+  {
+   "@id": "esra:appliedCurrentDensity",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Applied current density"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A preparation-step parameter: the current density applied in an electrodeposition, electropolymerization or formation step (dictionary unit mA/cm2)."
+   },
+   "skos:notation": "appliedCurrentDensity"
+  },
+  {
+   "@id": "esra:appliedPressure",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Applied pressure"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A preparation-step parameter: the pressure applied when pressing, calendering, assembling or crimping (dictionary unit MPa)."
+   },
+   "skos:notation": "appliedPressure"
+  },
+  {
+   "@id": "esra:approvedAt",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "approved at"
+   },
+   "schema:domainIncludes": {
+    "@id": "esra:DerivedValue"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "When the approve_value action in force approved the derived value."
+   },
+   "skos:notation": "approvedAt"
+  },
+  {
+   "@id": "esra:approvedBy",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "approved by"
+   },
+   "schema:domainIncludes": {
+    "@id": "esra:DerivedValue"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "Who approved the derived value, from the approve_value action in force."
+   },
+   "skos:notation": "approvedBy"
   },
   {
    "@id": "esra:area_cm2",
@@ -1127,6 +1487,28 @@
     "@value": "The area of a cell's electrode or of a sample, in square centimetres."
    },
    "skos:notation": "area_cm2"
+  },
+  {
+   "@id": "esra:arealCapacity",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Areal capacity"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A preparation-step parameter: the areal capacity passed in an electrodeposition or formation step (dictionary unit mAh/cm2)."
+   },
+   "skos:notation": "arealCapacity"
   },
   {
    "@id": "esra:asksAbout",
@@ -1211,7 +1593,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -1239,7 +1621,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -1256,6 +1638,31 @@
     "@language": "en",
     "@value": "The record's own parts as a JSON literal, keyed by their path in the scan entry."
    }
+  },
+  {
+   "@id": "esra:authorAdded",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "author added"
+   },
+   "schema:domainIncludes": {
+    "@id": "schema:PropertyValue"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "True on a parameter the author added through the dataset's JSON-LD, which is not an ESRA field."
+   },
+   "skos:notation": "authorAdded"
   },
   {
    "@id": "esra:authored",
@@ -1288,12 +1695,34 @@
    }
   },
   {
+   "@id": "esra:ballToPowderRatio",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Ball to powder ratio"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A preparation-step parameter: the ball-to-powder ratio of a ball-milling step, a dimensionless ratio such as 30:1."
+   },
+   "skos:notation": "ballToPowderRatio"
+  },
+  {
    "@id": "esra:basis",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -1309,12 +1738,36 @@
    }
   },
   {
+   "@id": "esra:batch",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "batch"
+   },
+   "schema:domainIncludes": {
+    "@id": "esra:SynthesisCard"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The PROV-O activity of making the card's batch: it had the card as its plan and used every parent sample."
+   }
+  },
+  {
    "@id": "esra:blocks",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -1338,7 +1791,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -1362,7 +1815,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -1379,6 +1832,55 @@
     "@language": "en",
     "@value": "The accounting category the record falls under, such as scan, provenance, entity, link or absence."
    }
+  },
+  {
+   "@id": "esra:cell",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "cell"
+   },
+   "schema:domainIncludes": {
+    "@id": "esra:DerivedValue"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The cell (trial) node the derived value was computed for."
+   }
+  },
+  {
+   "@id": "esra:cellSampleId",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "cell sample ID"
+   },
+   "schema:domainIncludes": {
+    "@id": "schema:Dataset"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The cell or sample ID the uploader gave the dataset."
+   },
+   "skos:notation": "cellSampleId"
   },
   {
    "@id": "esra:cell_id",
@@ -1488,7 +1990,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -1512,7 +2014,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -1533,7 +2035,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -1558,7 +2060,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -1583,7 +2085,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -1600,6 +2102,28 @@
     "@language": "en",
     "@value": "One part of a cell with its role, material, how it was decided and its source."
    }
+  },
+  {
+   "@id": "esra:componentRatio",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Component ratio"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A preparation-step parameter: the ratio of the components mixed, ground, dissolved or cast, in free form such as 66:31:3 wt% or 1:2 molar."
+   },
+   "skos:notation": "componentRatio"
   },
   {
    "@id": "esra:componentsKey",
@@ -1657,7 +2181,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -1707,12 +2231,34 @@
    "skos:notation": "computedInto"
   },
   {
+   "@id": "esra:conditionalOn",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "conditional on"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "What a value's uncertainty is conditional on, as the derivation states it."
+   },
+   "skos:notation": "conditionalOn"
+  },
+  {
    "@id": "esra:conflict",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -1753,12 +2299,56 @@
    "skos:notation": "conflictsWith"
   },
   {
+   "@id": "esra:coolingRate",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Cooling rate"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A preparation-step parameter: the cooling rate of a cooling, quenching, annealing or sintering step (dictionary unit degC/min)."
+   },
+   "skos:notation": "coolingRate"
+  },
+  {
+   "@id": "esra:counterElectrode",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Counter electrode"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A preparation-step parameter: the counter electrode of an electrodeposition, electropolymerization or formation step, as written."
+   },
+   "skos:notation": "counterElectrode"
+  },
+  {
    "@id": "esra:csv",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -1782,7 +2372,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -1800,6 +2390,31 @@
     "@value": "The SHA-256 checksum of the table's CSV copy."
    },
    "skos:notation": "csvSha256"
+  },
+  {
+   "@id": "esra:dataQuality",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "data quality"
+   },
+   "schema:domainIncludes": {
+    "@id": "schema:Dataset"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The uploader's data-quality declaration for a dataset whose data has caveats or a problem; a good dataset has none."
+   },
+   "skos:notation": "dataQuality"
   },
   {
    "@id": "esra:declaredBy",
@@ -1832,7 +2447,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -1859,7 +2474,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -1881,12 +2496,34 @@
    }
   },
   {
+   "@id": "esra:depositionSubstrate",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Deposition substrate"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A preparation-step parameter: the substrate a casting, coating, sputtering or deposition step was done on, as written."
+   },
+   "skos:notation": "depositionSubstrate"
+  },
+  {
    "@id": "esra:derivedCorrections",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -1945,7 +2582,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -1965,12 +2602,37 @@
    "skos:notation": "derivedFromCount"
   },
   {
+   "@id": "esra:derivedLayerVersion",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "derived layer version"
+   },
+   "schema:domainIncludes": {
+    "@id": "schema:Dataset"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The version of the derived-layer document format."
+   },
+   "skos:notation": "derivedLayerVersion"
+  },
+  {
    "@id": "esra:derivedStated",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -2021,6 +2683,30 @@
    "skos:notation": "derivedValues"
   },
   {
+   "@id": "esra:diagnostics",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "diagnostics"
+   },
+   "schema:domainIncludes": {
+    "@id": "esra:DerivedValue"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "What a reviewer needs to judge the derived value, such as the fitted circuit, the intercept beside a fitted value and the reader's notes, as a JSON object."
+   }
+  },
+  {
    "@id": "esra:diameter_cm",
    "@type": "owl:DatatypeProperty",
    "dcterms:creator": "ESRA platform",
@@ -2062,6 +2748,28 @@
    "skos:notation": "diameter_cm"
   },
   {
+   "@id": "esra:dispensedVolume",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Dispensed volume"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A preparation-step parameter: the volume dissolved, added, dosed, washed with or filled in a step (dictionary unit mL)."
+   },
+   "skos:notation": "dispensedVolume"
+  },
+  {
    "@id": "esra:doi",
    "@type": "owl:DatatypeProperty",
    "dcterms:creator": "ESRA platform",
@@ -2098,7 +2806,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -2122,7 +2830,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -2149,7 +2857,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -2178,7 +2886,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -2203,7 +2911,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -2224,7 +2932,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -2249,7 +2957,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -2271,7 +2979,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -2296,6 +3004,126 @@
     "@language": "en",
     "@value": "On a data card, worked queries with their grep and SPARQL forms; under unread files, example paths of files no reader opened."
    }
+  },
+  {
+   "@id": "esra:excluded",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "excluded"
+   },
+   "schema:domainIncludes": {
+    "@id": "esra:DerivedValue"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "True when a mark_outlier or retract action in force excludes the derived value from comparisons; the record itself is kept."
+   }
+  },
+  {
+   "@id": "esra:excludedBy",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "excluded by"
+   },
+   "schema:domainIncludes": {
+    "@id": "esra:DerivedValue"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The id of the mark_outlier or retract action that excludes the derived value from comparisons."
+   },
+   "skos:notation": "excludedBy"
+  },
+  {
+   "@id": "esra:excludes",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "excludes"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "What a value's uncertainty leaves out, as the derivation states it."
+   }
+  },
+  {
+   "@id": "esra:experimentDate",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "experiment date"
+   },
+   "schema:domainIncludes": {
+    "@id": "schema:Dataset"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The day the data were measured, as YYYY-MM-DD, from the upload form or the edit page."
+   },
+   "skos:notation": "experimentDate"
+  },
+  {
+   "@id": "esra:experimentType",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "experiment type"
+   },
+   "schema:domainIncludes": {
+    "@id": "schema:Dataset"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The ESRA experiment type token of the dataset, such as EIS or XRD."
+   },
+   "skos:notation": "experimentType"
   },
   {
    "@id": "esra:experiment_id",
@@ -2326,6 +3154,73 @@
    "skos:notation": "experiment_id"
   },
   {
+   "@id": "esra:family",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "family"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The material family of a card's product, a key from ESRA's family list."
+   }
+  },
+  {
+   "@id": "esra:familyOther",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "family other"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The family of a card's product in the lab's own words, when its family is other."
+   },
+   "skos:notation": "familyOther"
+  },
+  {
+   "@id": "esra:field",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "field"
+   },
+   "schema:domainIncludes": {
+    "@id": "schema:Action"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The card field a change in the card's history touched."
+   }
+  },
+  {
    "@id": "esra:fieldKey",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
@@ -2353,7 +3248,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -2385,7 +3280,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -2418,7 +3313,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -2443,7 +3338,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -2468,7 +3363,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -2539,7 +3434,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -2564,7 +3459,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -2619,7 +3514,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -2669,12 +3564,37 @@
    "skos:notation": "fromBatch"
   },
   {
+   "@id": "esra:fromSynthesisCard",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "from synthesis card"
+   },
+   "schema:domainIncludes": {
+    "@id": "schema:ChemicalSubstance"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "On a material derived from a linked synthesis-card product, the ID of that card; such a material is shown, never imported back."
+   },
+   "skos:notation": "fromSynthesisCard"
+  },
+  {
    "@id": "esra:given",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -2698,7 +3618,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -2723,7 +3643,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -2748,7 +3668,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -2768,12 +3688,56 @@
    "skos:notation": "givenSources"
   },
   {
+   "@id": "esra:gloveboxOxygenLevel",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Glovebox oxygen level"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A preparation-step parameter: the glovebox oxygen level during the step (dictionary unit ppm)."
+   },
+   "skos:notation": "gloveboxOxygenLevel"
+  },
+  {
+   "@id": "esra:gloveboxWaterLevel",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Glovebox water level"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A preparation-step parameter: the glovebox water level during the step (dictionary unit ppm)."
+   },
+   "skos:notation": "gloveboxWaterLevel"
+  },
+  {
    "@id": "esra:grep",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -2794,7 +3758,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -2859,7 +3823,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -2886,7 +3850,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -2906,12 +3870,34 @@
    "skos:notation": "headerRow"
   },
   {
+   "@id": "esra:heatingRate",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Heating rate"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A preparation-step parameter: the heating rate of a heating, annealing, calcining, sintering or curing step (dictionary unit degC/min)."
+   },
+   "skos:notation": "heatingRate"
+  },
+  {
    "@id": "esra:hierarchy",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -2927,6 +3913,30 @@
    "skos:definition": {
     "@language": "en",
     "@value": "The ordered folder names between the study root and the cell's folder."
+   }
+  },
+  {
+   "@id": "esra:history",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "history"
+   },
+   "schema:domainIncludes": {
+    "@id": "esra:SynthesisCard"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The card's change history as schema.org Actions, oldest first."
    }
   },
   {
@@ -2999,12 +4009,57 @@
    "skos:notation": "inputFile"
   },
   {
+   "@id": "esra:inputs",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "inputs"
+   },
+   "schema:domainIncludes": {
+    "@id": "esra:DerivedValue"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The inputs handed to the tool, each a PropertyValue with its name, value, unit, source, metadata key, raw value and origin."
+   }
+  },
+  {
+   "@id": "esra:instructions",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "instructions"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "How to use the reference template with an LLM, as text."
+   }
+  },
+  {
    "@id": "esra:instrumentCorrections",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -3029,7 +4084,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -3049,12 +4104,108 @@
    "skos:notation": "instrumentRead"
   },
   {
+   "@id": "esra:ionOther",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "ion other"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The working ion of a card's product in the lab's own words, when its working ion is other."
+   },
+   "skos:notation": "ionOther"
+  },
+  {
+   "@id": "esra:iriStatus",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "iri status"
+   },
+   "schema:domainIncludes": {
+    "@id": "schema:PropertyValue"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "How ESRA classifies the field's propertyID term, such as valid, external or minted."
+   },
+   "skos:notation": "iriStatus"
+  },
+  {
+   "@id": "esra:issue",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "issue"
+   },
+   "schema:domainIncludes": {
+    "@id": "esra:DataQualityAssessment"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The stable keys of the issues the uploader picked from the technique's list and the general list."
+   }
+  },
+  {
+   "@id": "esra:issueKind",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "issue kind"
+   },
+   "schema:domainIncludes": {
+    "@id": "esra:DataQualityAssessment"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "What went wrong: the measurement, the sample itself (a real result), or unknown."
+   },
+   "skos:notation": "issueKind"
+  },
+  {
    "@id": "esra:joinBasis",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -3074,12 +4225,33 @@
    "skos:notation": "joinBasis"
   },
   {
+   "@id": "esra:key",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "key"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The metadata key an input was read from, as spelled there, possibly an alias of the input's name."
+   }
+  },
+  {
    "@id": "esra:kind",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -3103,12 +4275,37 @@
    }
   },
   {
+   "@id": "esra:labelRead",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "label read"
+   },
+   "schema:domainIncludes": {
+    "@id": "esra:SynthesisSample"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The name the instrument wrote for the sample, by which the dataset was linked to it."
+   },
+   "skos:notation": "labelRead"
+  },
+  {
    "@id": "esra:labels",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -3159,7 +4356,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -3184,7 +4381,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -3283,7 +4480,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -3520,7 +4717,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -3618,6 +4815,31 @@
    "skos:notation": "madeOf"
   },
   {
+   "@id": "esra:madeWhere",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "made where"
+   },
+   "schema:domainIncludes": {
+    "@id": "esra:SynthesisCard"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "Where the card's batch was made, as the maker wrote it."
+   },
+   "skos:notation": "madeWhere"
+  },
+  {
    "@id": "esra:mass_mg",
    "@type": "owl:DatatypeProperty",
    "dcterms:creator": "ESRA platform",
@@ -3666,7 +4888,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -3687,7 +4909,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -3709,7 +4931,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -3733,7 +4955,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -3797,7 +5019,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -3817,12 +5039,34 @@
    "skos:notation": "materialRole"
   },
   {
+   "@id": "esra:materialVocabulary",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "material vocabulary"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The allowed values for the material PropertyValues of the template's about list: families, roles, working ions, origins, preparation scopes, operations and parameter names."
+   },
+   "skos:notation": "materialVocabulary"
+  },
+  {
    "@id": "esra:materials",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -3969,7 +5213,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -3987,6 +5231,50 @@
     "@value": "The metadata sheet rows that describe the cell, each with its sheet file, sheet, row and whether it is empty."
    },
    "skos:notation": "metadataRows"
+  },
+  {
+   "@id": "esra:millingBallDiameter",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Milling ball diameter"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A preparation-step parameter: the diameter of the milling balls in a ball-milling step (dictionary unit mm)."
+   },
+   "skos:notation": "millingBallDiameter"
+  },
+  {
+   "@id": "esra:millingBallMaterial",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Milling ball material"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A preparation-step parameter: the material of the milling balls in a ball-milling step, as written."
+   },
+   "skos:notation": "millingBallMaterial"
   },
   {
    "@id": "esra:model",
@@ -4024,7 +5312,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -4049,7 +5337,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -4074,7 +5362,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -4099,7 +5387,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -4149,7 +5437,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -4173,7 +5461,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -4246,7 +5534,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -4270,7 +5558,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -4293,12 +5581,36 @@
    "skos:notation": "ontologyLabel"
   },
   {
+   "@id": "esra:operation",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "operation"
+   },
+   "schema:domainIncludes": {
+    "@id": "schema:HowToStep"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A preparation step's operation, a key from ESRA's controlled operation list such as press or sinter; in the reference template, the list of allowed operations."
+   }
+  },
+  {
    "@id": "esra:optional",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -4807,7 +6119,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -4832,12 +6144,37 @@
    "skos:notation": "otherStudies"
   },
   {
+   "@id": "esra:outputKind",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "output kind"
+   },
+   "schema:domainIncludes": {
+    "@id": "schema:PropertyValue"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "Written as diagnostic on an output that describes the measurement or the fit rather than the cell, such as a residual, a pass flag, a count or a goodness of fit; an output without it is a quantity."
+   },
+   "skos:notation": "outputKind"
+  },
+  {
    "@id": "esra:outputs",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -4853,6 +6190,101 @@
    "skos:definition": {
     "@language": "en",
     "@value": "The quantities the metric produces, each with its name, unit and ontology term."
+   }
+  },
+  {
+   "@id": "esra:paramHash",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "param hash"
+   },
+   "schema:domainIncludes": {
+    "@id": "esra:DerivedValue"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The SHA-1 of the canonical JSON of the run's workflow, version, input files, input values and parameters; its first eight characters end the derived value's address."
+   },
+   "skos:notation": "paramHash"
+  },
+  {
+   "@id": "esra:parameter",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "parameter"
+   },
+   "schema:domainIncludes": {
+    "@id": "schema:HowToStep"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A preparation step's parameter values, each a PropertyValue; in the reference template, the list of recognised parameter names."
+   }
+  },
+  {
+   "@id": "esra:parameterNote",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "parameter note"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A note in the reference template on how preparation parameter names are read."
+   },
+   "skos:notation": "parameterNote"
+  },
+  {
+   "@id": "esra:parameters",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "parameters"
+   },
+   "schema:domainIncludes": {
+    "@id": "esra:DerivedValue"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The parameters the derivation ran with, as a JSON object."
    }
   },
   {
@@ -4894,12 +6326,66 @@
    "skos:notation": "partOf"
   },
   {
+   "@id": "esra:pi",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "pi"
+   },
+   "schema:domainIncludes": {
+    "@id": "esra:SynthesisCard"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The principal investigator's name the card gives."
+   }
+  },
+  {
+   "@id": "esra:platformCommit",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "platform commit"
+   },
+   "schema:domainIncludes": [
+    {
+     "@id": "esra:DerivedValue"
+    },
+    {
+     "@id": "schema:Dataset"
+    }
+   ],
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The git commit of the ESRA platform that wrote the derived value or the derived-layer document, ending in -dirty when tracked files had uncommitted changes."
+   },
+   "skos:notation": "platformCommit"
+  },
+  {
    "@id": "esra:positionNamed",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -4919,12 +6405,268 @@
    "skos:notation": "positionNamed"
   },
   {
+   "@id": "esra:potentialScanRate",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Potential scan rate"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A preparation-step parameter: the potential scan rate of an electrodeposition, electropolymerization or formation step (dictionary unit mV/s)."
+   },
+   "skos:notation": "potentialScanRate"
+  },
+  {
+   "@id": "esra:potentialWindow",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Potential window"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A preparation-step parameter: the potential window of an electrodeposition, electropolymerization or formation step (dictionary unit V)."
+   },
+   "skos:notation": "potentialWindow"
+  },
+  {
+   "@id": "esra:preparation",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "preparation"
+   },
+   "schema:domainIncludes": {
+    "@id": "schema:ChemicalSubstance"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The preparation steps done to a material, each a HowToStep with its operation and parameters."
+   }
+  },
+  {
+   "@id": "esra:preparationNote",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "preparation note"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A note in the reference template on how a material's origin and its preparation steps are written."
+   },
+   "skos:notation": "preparationNote"
+  },
+  {
+   "@id": "esra:principalInvestigator",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "principal investigator"
+   },
+   "schema:domainIncludes": {
+    "@id": "schema:Dataset"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The principal investigator or investigators of the dataset, each a Person."
+   },
+   "skos:notation": "principalInvestigator"
+  },
+  {
+   "@id": "esra:processAtmosphere",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Process atmosphere"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A preparation-step parameter: the atmosphere the step was done in, as written."
+   },
+   "skos:notation": "processAtmosphere"
+  },
+  {
+   "@id": "esra:processDuration",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Process duration"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A preparation-step parameter: how long the step lasted, such as a heating, mixing, pressing or washing time (dictionary unit h)."
+   },
+   "skos:notation": "processDuration"
+  },
+  {
+   "@id": "esra:processEquipment",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Process equipment"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A preparation-step parameter: the device used for the step, its name and model as written."
+   },
+   "skos:notation": "processEquipment"
+  },
+  {
+   "@id": "esra:processSolvent",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Process solvent"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A preparation-step parameter: the solvent used in the step, as written."
+   },
+   "skos:notation": "processSolvent"
+  },
+  {
+   "@id": "esra:product",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "product"
+   },
+   "schema:domainIncludes": {
+    "@id": "esra:SynthesisCard"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "One product the card's batch made, a ChemicalSubstance for each row of the card's sample table."
+   }
+  },
+  {
+   "@id": "esra:project",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "project"
+   },
+   "schema:domainIncludes": [
+    {
+     "@id": "esra:SynthesisCard"
+    },
+    {
+     "@id": "schema:Dataset"
+    }
+   ],
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The project title of a dataset or a synthesis card, as a field of its own."
+   }
+  },
+  {
    "@id": "esra:provenance",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -4948,7 +6690,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -4973,7 +6715,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -4998,7 +6740,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -5110,12 +6852,34 @@
    "skos:notation": "raisedOn"
   },
   {
+   "@id": "esra:rawValue",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "raw value"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "An input's value as stated under its metadata key, before it was scaled to the input's unit."
+   },
+   "skos:notation": "rawValue"
+  },
+  {
    "@id": "esra:readersThatOpened",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -5140,7 +6904,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -5164,7 +6928,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -5189,7 +6953,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -5209,12 +6973,34 @@
    "skos:notation": "recordedOrigins"
   },
   {
+   "@id": "esra:referenceElectrode",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Reference electrode"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A preparation-step parameter: the reference electrode a stated potential of an electrodeposition, electropolymerization or formation step is measured against, as written."
+   },
+   "skos:notation": "referenceElectrode"
+  },
+  {
    "@id": "esra:releaseVersion",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -5242,7 +7028,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -5266,7 +7052,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -5290,12 +7076,62 @@
    }
   },
   {
+   "@id": "esra:requiredWhen",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "required when"
+   },
+   "schema:domainIncludes": {
+    "@id": "schema:PropertyValue"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "For a field required only for some kinds of its experiment type, the field naming the kind and the values that make it required."
+   },
+   "skos:notation": "requiredWhen"
+  },
+  {
+   "@id": "esra:requirementLevel",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "requirement level"
+   },
+   "schema:domainIncludes": {
+    "@id": "schema:PropertyValue"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "Whether the upload form requires the field: required, optional, or conditional (required only for some kinds of its type)."
+   },
+   "skos:notation": "requirementLevel"
+  },
+  {
    "@id": "esra:researcher",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -5319,7 +7155,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -5344,7 +7180,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -5412,12 +7248,55 @@
    }
   },
   {
+   "@id": "esra:roles",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "roles"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The roles of a card's product, such as electrolyte or cathode, joined by commas."
+   }
+  },
+  {
+   "@id": "esra:rotationSpeed",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Rotation speed"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A preparation-step parameter: the rotation speed of a milling, mixing, stirring, centrifuging or spin-coating step (dictionary unit rpm)."
+   },
+   "skos:notation": "rotationSpeed"
+  },
+  {
    "@id": "esra:row",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -5441,7 +7320,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -5459,6 +7338,31 @@
     "@value": "The address template of any cell in the table: file, sheet, column letter and row."
    },
    "skos:notation": "rowLocator"
+  },
+  {
+   "@id": "esra:runAt",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "run at"
+   },
+   "schema:domainIncludes": {
+    "@id": "esra:DerivedValue"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "When the derivation ran, as an ISO 8601 UTC time."
+   },
+   "skos:notation": "runAt"
   },
   {
    "@id": "esra:sameMaterialAs",
@@ -5494,6 +7398,52 @@
     "@value": "A confirmed answer that two material names are one compound."
    },
    "skos:notation": "sameMaterialAs"
+  },
+  {
+   "@id": "esra:sample",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "sample"
+   },
+   "schema:domainIncludes": {
+    "@id": "schema:Dataset"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The synthesis sample or samples a dataset measured, each a SynthesisSample."
+   }
+  },
+  {
+   "@id": "esra:sampleId",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "sample ID"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The ESRA sample ID assigned to a card's product at minting."
+   },
+   "skos:notation": "sampleId"
   },
   {
    "@id": "esra:samplesFrom",
@@ -5532,7 +7482,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -5557,7 +7507,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -5578,6 +7528,30 @@
     "@value": "The version name of the scanner that ran the scan."
    },
    "skos:notation": "scannerVersion"
+  },
+  {
+   "@id": "esra:scope",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "scope"
+   },
+   "schema:domainIncludes": {
+    "@id": "esra:SynthesisCard"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The kind of preparation the card records, a key such as material_synthesis or electrolyte_preparation."
+   }
   },
   {
    "@id": "esra:separator_thickness_um",
@@ -5708,7 +7682,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -5732,12 +7706,56 @@
    }
   },
   {
+   "@id": "esra:shownId",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "shown ID"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The ID people see for a card's product, such as ESRA-BATCH-0417 or ESRA-SAMPLE-1385, beside its stored sample ID."
+   },
+   "skos:notation": "shownId"
+  },
+  {
+   "@id": "esra:solutionConcentration",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Solution concentration"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A preparation-step parameter: the concentration of a solution dissolved, added, dosed, mixed or filled in the step (dictionary unit mol/L)."
+   },
+   "skos:notation": "solutionConcentration"
+  },
+  {
    "@id": "esra:source",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -5764,7 +7782,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -5789,7 +7807,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -5814,7 +7832,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -5839,7 +7857,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -5861,7 +7879,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -5886,7 +7904,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -5906,12 +7924,37 @@
    "skos:notation": "sourceSheet"
   },
   {
+   "@id": "esra:sourceSpreadsheet",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "source spreadsheet"
+   },
+   "schema:domainIncludes": {
+    "@id": "esra:SynthesisCard"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The spreadsheet file, sheet and rows a card was built from, as text."
+   },
+   "skos:notation": "sourceSpreadsheet"
+  },
+  {
    "@id": "esra:sparql",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -5967,7 +8010,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -6187,6 +8230,31 @@
    }
   },
   {
+   "@id": "esra:stepKey",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "step key"
+   },
+   "schema:domainIncludes": {
+    "@id": "schema:HowToStep"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A preparation step's stable key, which names the step whatever its position."
+   },
+   "skos:notation": "stepKey"
+  },
+  {
    "@id": "esra:supersededBy",
    "@type": "owl:ObjectProperty",
    "dcterms:creator": "ESRA platform",
@@ -6248,12 +8316,34 @@
    }
   },
   {
+   "@id": "esra:supportingElectrolyte",
+   "@type": "owl:Class",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "Supporting electrolyte"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A preparation-step parameter: the supporting electrolyte of an electrodeposition, electropolymerization or formation step, salt and concentration as written."
+   },
+   "skos:notation": "supportingElectrolyte"
+  },
+  {
    "@id": "esra:table",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -6282,7 +8372,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -6307,7 +8397,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -6332,7 +8422,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -6430,12 +8520,62 @@
    "skos:notation": "temperature_c"
   },
   {
+   "@id": "esra:templateNotes",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "template notes"
+   },
+   "schema:domainIncludes": {
+    "@id": "esra:SynthesisCard"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The starter card document's lists of allowed values and a read-me, ignored when the document is uploaded."
+   },
+   "skos:notation": "templateNotes"
+  },
+  {
+   "@id": "esra:termNote",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "term note"
+   },
+   "schema:domainIncludes": {
+    "@id": "schema:PropertyValue"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "Why an output's propertyID is only an approximation of the quantity, such as a generic quantity kind where the ontology has no specific term."
+   },
+   "skos:notation": "termNote"
+  },
+  {
    "@id": "esra:text",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -6529,7 +8669,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -6553,7 +8693,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -6572,12 +8712,65 @@
    }
   },
   {
+   "@id": "esra:toolVersion",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "tool version"
+   },
+   "rdfs:seeAlso": {
+    "@id": "schema:softwareVersion"
+   },
+   "schema:domainIncludes": {
+    "@id": "esra:DerivedValue"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The version of the tool that computed the derived value, when the tool reports it."
+   },
+   "skos:notation": "toolVersion"
+  },
+  {
+   "@id": "esra:toolsUsed",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "tools used"
+   },
+   "schema:domainIncludes": {
+    "@id": "esra:DerivedValue"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The tool functions the run used, when the tool reports them."
+   },
+   "skos:notation": "toolsUsed"
+  },
+  {
    "@id": "esra:trial",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -6601,7 +8794,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -6651,12 +8844,36 @@
    }
   },
   {
+   "@id": "esra:uncertainty",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "uncertainty"
+   },
+   "schema:domainIncludes": {
+    "@id": "schema:PropertyValue"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The uncertainty the derivation computed for an output, with its kind, value, unit and what it rests on, written on the output itself."
+   }
+  },
+  {
    "@id": "esra:unit",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -6774,7 +8991,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -6799,7 +9016,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -6824,7 +9041,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -6849,7 +9066,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -6896,7 +9113,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -6920,7 +9137,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -6945,7 +9162,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -6961,6 +9178,76 @@
    "skos:definition": {
     "@language": "en",
     "@value": "Every distinct value of the column in first-seen order, written only when there are few enough."
+   }
+  },
+  {
+   "@id": "esra:variable",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "variable"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "A card product's values in the card's varying columns, each a PropertyValue."
+   }
+  },
+  {
+   "@id": "esra:variableUnits",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "variable units"
+   },
+   "schema:domainIncludes": {
+    "@id": "esra:SynthesisCard"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The units of the card's varying columns, as a map from column name to unit."
+   },
+   "skos:notation": "variableUnits"
+  },
+  {
+   "@id": "esra:variables",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "variables"
+   },
+   "schema:domainIncludes": {
+    "@id": "esra:SynthesisCard"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The ordered names of the columns of the card's sample table that differ from product to product."
    }
   },
   {
@@ -7055,12 +9342,36 @@
    }
   },
   {
+   "@id": "esra:verbatim",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "verbatim"
+   },
+   "schema:domainIncludes": {
+    "@id": "schema:PropertyValue"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "True on a preparation parameter ESRA's parameter dictionary does not know, kept as written with no unit or term."
+   }
+  },
+  {
    "@id": "esra:verifiedBy",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -7077,12 +9388,107 @@
    "skos:notation": "verifiedBy"
   },
   {
+   "@id": "esra:warnings",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "warnings"
+   },
+   "schema:domainIncludes": {
+    "@id": "esra:DerivedValue"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The warnings the tool raised on the run, copied and never dropped."
+   }
+  },
+  {
+   "@id": "esra:workflow",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "workflow"
+   },
+   "schema:domainIncludes": {
+    "@id": "esra:DerivedValue"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The name of the ESRA derivation workflow that produced the derived value."
+   }
+  },
+  {
+   "@id": "esra:workflowVersion",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "workflow version"
+   },
+   "schema:domainIncludes": {
+    "@id": "esra:DerivedValue"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The version of the derivation workflow that produced the derived value."
+   },
+   "skos:notation": "workflowVersion"
+  },
+  {
+   "@id": "esra:workingIon",
+   "@type": "rdf:Property",
+   "dcterms:creator": "ESRA platform",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-17"
+   },
+   "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
+   "rdfs:isDefinedBy": {
+    "@id": "https://data.energystoragera.org/ns"
+   },
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "working ion"
+   },
+   "skos:definition": {
+    "@language": "en",
+    "@value": "The working ion of a card's product, a key from ESRA's ion list."
+   },
+   "skos:notation": "workingIon"
+  },
+  {
    "@id": "esra:writtenByReader",
    "@type": "rdf:Property",
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:source": "Data_pipeline/ontology/vocabulary/graph_terms.yaml",
    "rdfs:isDefinedBy": {
@@ -7107,7 +9513,7 @@
    "dcterms:creator": "ESRA platform",
    "dcterms:date": {
     "@type": "xsd:date",
-    "@value": "2026-11-15"
+    "@value": "2026-12-17"
    },
    "dcterms:description": {
     "@language": "en",
@@ -7129,9 +9535,9 @@
     "@value": "ESRA ontology"
    },
    "owl:versionIRI": {
-    "@id": "https://data.energystoragera.org/ns/2026-11-17"
+    "@id": "https://data.energystoragera.org/ns/2026-12-17"
    },
-   "owl:versionInfo": "2026-11-17",
+   "owl:versionInfo": "2026-12-17",
    "rdfs:comment": {
     "@language": "en",
     "@value": "The terms of the ESRA namespace: the classes, properties and links of the working graph, the vocabulary of the semantic layer and the terms a person approved. Generated by Data_pipeline/ontology/build_esra_ttl.py."
