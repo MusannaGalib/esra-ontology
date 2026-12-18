@@ -4,7 +4,7 @@ The terms of the ESRA namespace, `https://data.energystoragera.org/ns#`, used by
 Energy Storage Research Alliance: the classes, properties and links of the working graph, the vocabulary of the
 semantic layer, and the terms a person reviewed and approved.
 
-- **Files:** [`esra.ttl`](esra.ttl) (Turtle, OWL) and [`esra.jsonld`](esra.jsonld). 365 terms in version 2026-12-17,
+- **Files:** [`esra.ttl`](esra.ttl) (Turtle, OWL) and [`esra.jsonld`](esra.jsonld). 374 terms in version 2026-12-18,
   each with a definition. Every `esra:` address in the platform's released knowledge graphs and in its
   published dataset records is defined here.
 - **Live:** `https://data.energystoragera.org/ns` (Turtle, JSON-LD or a readable page, by content negotiation).
@@ -15,6 +15,9 @@ semantic layer, and the terms a person reviewed and approved.
 - **Links to other ontologies:** a class that is a kind of an EMMO, BattINFO, CHAMEO or schema.org class says so
   with `rdfs:subClassOf` (never `owl:equivalentClass`); a property with the same meaning as a standard one uses
   `rdfs:subPropertyOf`, a related one `rdfs:seeAlso`; a quantity names its standard term with `schema:propertyID`.
+  An ESRA term with a published counterpart names it with `skos:exactMatch`, `skos:closeMatch`, `skos:broadMatch`
+  or `skos:relatedMatch`; the same mappings as a table: `https://data.energystoragera.org/ns.sssom.tsv` (SSSOM).
+- **Retired terms** stay defined, with `owl:deprecated true` and `dcterms:isReplacedBy`, so earlier records resolve.
 - **Definitions:** every term has a `skos:definition`.
 - **Cite:** see [`CITATION.cff`](CITATION.cff).
 
